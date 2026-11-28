@@ -12,7 +12,7 @@ execute:
 
 website:
   title: "naenumtou"
-  description: "Quantitative credit risk modelling: IFRS 9 / TFRS 9, PD, LGD, EAD and ECL, explained from the model logic up."
+  description: "Notes on credit risk modelling — IFRS 9 / TFRS 9, PD, LGD, EAD and validation. Key logic first, end-to-end code included."
   site-url: https://naenumtou.github.io
   repo-url: https://github.com/naenumtou/naenumtou.github.io
   favicon: assets/favicon.svg
@@ -20,9 +20,11 @@ website:
   search:
     location: navbar
     type: overlay
-  page-navigation: true
-  back-to-top-navigation: true
+  page-navigation: false
   navbar:
+    logo: assets/logo.svg
+    logo-alt: "naenumtou logo"
+    title: "naenumtou"
     left:
       - href: blog.qmd
         text: Blog
@@ -36,25 +38,39 @@ website:
         aria-label: GitHub
       - icon: rss
         href: blog.xml
-        aria-label: RSS
+        aria-label: RSS feed
   page-footer:
-    left: "© 2026 naenumtou"
-    right: "Built with [Quarto](https://quarto.org) · Hosted on GitHub Pages"
+    left: "© 2026 naenumtou · Notes on credit risk modelling"
+    right:
+      - icon: github
+        href: https://github.com/naenumtou
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
 
 format:
   html:
     theme:
-      light: [litera, assets/theme-light.scss]
-      dark: [darkly, assets/theme-dark.scss]
+      light: assets/theme-light.scss
+      dark: assets/theme-dark.scss
     respect-user-color-scheme: true
-    css: assets/styles.css
+    css:
+      - assets/tokens.css
+      - assets/site.css
+    include-after-body:
+      - text: <script src="/assets/site.js"></script>
     toc: true
-    toc-depth: 3
+    toc-depth: 2
+    toc-title: "On this page"
     code-copy: true
-    code-overflow: wrap
-    highlight-style:
-      light: github
-      dark: github-dark
+    code-overflow: scroll
+    highlight-style: github-dark
     html-math-method: mathjax
     smooth-scroll: true
     link-external-newwindow: true
+    mermaid:
+      theme: neutral
+
+resources:
+  - assets/site.js

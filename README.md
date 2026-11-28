@@ -11,7 +11,9 @@ Code results are stored in `_freeze/`. CI never runs Python; it reuses those sto
 ## Write a new article
 
 1. Copy `posts/_template/` to `posts/<yyyy-mm-short-name>/`.
-2. Edit the header (`title`, `description`, `date`, `categories`) and write.
+2. Edit the header (`title`, `description`, `date`, `categories`, `cover`, `tone`) and write.
+   - `cover`: chart motif for the card and article cover — `histogram`, `survival`, `roc`, `decay`, `heatmap`, `calibration`, `code` or `lines`.
+   - `tone`: cover colour — `blue` (modelling), `pink` (validation), `green` (Python/tools), `orange` (regulation) or `brand`.
 3. If the post has code: run `quarto render posts/<folder>/` so `_freeze/` is updated.
 4. Remove `draft: true`, commit, push.
 
@@ -47,7 +49,8 @@ projects.qmd         featured repositories
 about.qmd            profile
 posts/_template/     starting point for new articles (never published)
 posts/<folder>/      one folder per article
-assets/              theme SCSS, CSS, favicon
+assets/              design tokens, theme SCSS, site.css, site.js (covers, filters), logo
+_templates/          listing templates (home, blog grid) and article title block
 _freeze/             stored code results (commit this)
 scripts/             Medium migration
 ```

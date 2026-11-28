@@ -1,0 +1,15 @@
+<header id="title-block-header" class="quarto-title-block default">
+  <div class="article-hero">
+    <span class="crumbs">$if(categories)$<b>$for(categories)$$categories$$sep$ · $endfor$</b>$endif$<span data-read-time>Article</span></span>
+    <h1 class="title">$title$</h1>
+    $if(description)$<p class="lead">$description$</p>$endif$
+    <div class="byline">
+      <div class="avatar" aria-hidden="true">LY</div>
+      <div>
+        <p class="name">$for(by-author)$$by-author.name.literal$$sep$, $endfor$</p>
+        <p class="sub">$if(date)$$date$$endif$</p>
+      </div>
+    </div>
+  </div>
+  $if(cover)$<div class="article-cover-wrap"><div class="article-cover cover" data-cover="$cover$" data-tone="$if(tone)$$tone$$else$blue$endif$"></div></div>$endif$
+</header>

@@ -3,6 +3,8 @@ title: "Calibrating PD to a Central Tendency: Why an Intercept Shift Is Enough"
 description: "A scorecard ranks borrowers; calibration decides the level. How to move the average PD to a target without touching rank order — and where it goes wrong."
 date: 2026-11-28
 categories: [PD, Calibration, IFRS 9]
+cover: histogram
+tone: blue
 image: thumbnail.png
 ---
 
@@ -55,12 +57,17 @@ $$
 
 The left side is strictly increasing in $\delta$, so a bracketing root finder converges reliably.
 
-::: {.callout-tip}
-## What to remember
+::: {.callout-note}
+## Key idea
 Calibration changes the level, not the ranking. Use the approximation to understand the shift; use the root find to report the number.
 :::
 
 ## Pitfalls a validator will raise
+
+::: {.callout-warning}
+## Common pitfall
+Calibrating on the development sample instead of the portfolio the model is applied to.
+:::
 
 - **Calibrating to the wrong population.** The mean PD should match CT on the *portfolio* you apply the model to, not on the development sample.
 - **CT window too short.** A CT taken from a benign period understates through-the-cycle risk; document why the window covers a full cycle.
@@ -131,17 +138,23 @@ The AUC is identical in every row — calibration did not change the ranking. Th
 ```{python}
 #| label: fig-calibration
 #| fig-cap: "PD distribution before and after calibration to a 3.5% central tendency."
+MUTED = "#8a94a6"  # readable on both light and dark grounds
+plt.rcParams.update({"text.color": MUTED, "axes.labelcolor": MUTED, "xtick.color": MUTED,
+                     "ytick.color": MUTED, "axes.edgecolor": MUTED, "font.size": 10})
+
 fig, ax = plt.subplots(figsize=(7, 3.8))
+fig.patch.set_alpha(0)
+ax.set_facecolor("none")
 bins = np.linspace(0, 0.4, 60)
-ax.hist(expit(scores), bins=bins, alpha=0.55, label="Uncalibrated")
-ax.hist(expit(scores + d_exact), bins=bins, alpha=0.55, label="Calibrated (exact)")
-ax.axvline(CT, linestyle="--", linewidth=1, color="black", label="Central tendency")
+ax.hist(expit(scores), bins=bins, color="#2e90fa", alpha=0.45, label="Uncalibrated")
+ax.hist(expit(scores + d_exact), bins=bins, color="#7f56d9", alpha=0.85, label="Calibrated (exact)")
+ax.axvline(CT, linestyle="--", linewidth=1.2, color=MUTED, label="Central tendency")
 ax.set_xlabel("PD")
 ax.set_ylabel("Borrowers")
 ax.legend(frameon=False)
 ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout()
-fig.savefig("thumbnail.png", dpi=150)
+fig.savefig("thumbnail.png", dpi=150, transparent=False, facecolor="white")
 plt.show()
 ```
 

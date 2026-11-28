@@ -1,13 +1,32 @@
 # Applies to every post in this folder.
 freeze: auto
-title-block-banner: true
-author: "naenumtou"
+author: "LengYi"
+date-format: "D MMM YYYY"
+body-classes: post-page
+toc-location: left
+toc-title: "On this page"
+title-block-banner: false
+template-partials:
+  - ../_templates/title-block.html
 code-fold: true
 code-summary: "Show code"
-code-tools: true
+code-tools: false
 citation: false
-# Comments: after enabling GitHub Discussions on the repo, get repo-id and
-# category-id from https://giscus.app and uncomment the block below.
+include-after-body:
+  - text: |
+      <template id="author-card-template">
+        <div class="author-card">
+          <div class="avatar" aria-hidden="true">LY</div>
+          <div>
+            <h4>LengYi</h4>
+            <p>Quantitative credit risk modeller in Thailand — IFRS 9 / TFRS 9 model development and independent validation.</p>
+          </div>
+        </div>
+      </template>
+# Front-matter fields used by the design:
+#   cover: histogram | survival | roc | decay | heatmap | calibration | code | lines
+#   tone:  blue | pink | green | orange | brand   (cover colour; defaults from first category)
+# Comments: after enabling GitHub Discussions, get ids from https://giscus.app and uncomment.
 # comments:
 #   giscus:
 #     repo: naenumtou/naenumtou.github.io
@@ -15,7 +34,6 @@ citation: false
 #     category: "Announcements"
 #     category-id: "DIC_xxxxxxxx"
 #     mapping: pathname
-#     reactions-enabled: true
 #     theme:
 #       light: light
-#       dark: dark
+#       dark: dark_dimmed

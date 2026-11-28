@@ -1,0 +1,35 @@
+```{=html}
+<%
+const tone = (c) => {
+  const k = String(c).toLowerCase();
+  if (/(valid|market)/.test(k)) return 'pink';
+  if (/(python|tool|workflow|code)/.test(k)) return 'green';
+  if (/(tfrs|ifrs|irrbb|regulat|basel)/.test(k)) return 'orange';
+  if (/(pd|lgd|ead|ecl|model|calib|sicr|stag)/.test(k)) return 'blue';
+  return 'brand';
+};
+const arrow = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+const card = (item, variant) => {
+  const cats = (item.categories || []).slice(0, 3);
+  const topic = item.tone || tone(cats[0] || '');
+  return `<article class="post-card ${variant}">
+  <a href="${item.path}" class="cover" tabindex="-1" aria-hidden="true" data-cover="${item.cover || 'lines'}" data-tone="${topic}"></a>
+  <div class="post-body">
+    <p class="meta-eyebrow">${item.author ? [].concat(item.author)[0] + ' • ' : ''}${item.date || ''}</p>
+    <h3 class="post-title"><a href="${item.path}"><span>${item.title}</span></a>${arrow}</h3>
+    ${item.description ? `<p class="excerpt">${item.description}</p>` : ''}
+    <div class="badges">${cats.map((c, i) => `<span class="badge badge-${i === 0 ? 'brand' : tone(c)}">${c}</span>`).join('')}</div>
+  </div>
+</article>`;
+};
+const list = items.slice(0, 3);
+%>
+<% if (list.length === 0) { %><p class="empty-state">No posts yet.</p><% } else if (list.length === 1) { %>
+<div class="recent single"><%= card(list[0], 'featured') %></div>
+<% } else { %>
+<div class="recent">
+  <%= card(list[0], 'featured') %>
+  <div class="stack"><% list.slice(1).forEach((it) => { %><%= card(it, 'horizontal') %><% }) %></div>
+</div>
+<% } %>
+```

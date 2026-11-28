@@ -1,28 +1,66 @@
 ---
-pagetitle: "naenumtou — credit risk modelling"
+pagetitle: "naenumtou — notes on credit risk modelling"
 page-layout: full
-title-block-banner: false
 toc: false
+body-classes: home-page
 listing:
-  id: recent
-  contents: posts
-  sort: "date desc"
-  type: grid
-  max-items: 6
-  categories: false
-  fields: [date, title, description, categories, reading-time]
-  feed: false
+  - id: recent
+    contents: posts
+    sort: "date desc"
+    template: _templates/listing-recent.ejs
+    date-format: "D MMM YYYY"
+    max-items: 3
+    fields: [title, description, date, author, categories, path, cover, tone]
+    feed: false
+  - id: all-posts
+    contents: posts
+    sort: "date desc"
+    template: _templates/listing-grid.ejs
+    date-format: "D MMM YYYY"
+    fields: [title, description, date, author, categories, path, cover, tone]
+    feed: false
 ---
 
 ::: {.hero}
+[Notes on credit risk modelling]{.eyebrow}
+
 # Credit risk models, explained from the logic up
 
-[Quantitative credit risk modeller working on IFRS 9 / TFRS 9 — PD, LGD, EAD and ECL frameworks, model development and independent validation. Articles focus on the reasoning behind each model; full end-to-end code is always included.]{.lead}
+[IFRS 9 / TFRS 9, PD, LGD, EAD and validation — the reasoning behind each model and the pitfalls a validator would raise, with full end-to-end code.]{.lead}
 
-[Read the blog](blog.qmd){.btn .btn-primary} [Projects](projects.qmd){.btn .btn-outline-primary}
+::: {.btn-row}
+[Subscribe via RSS](blog.xml){.btn .btn-primary} [GitHub](https://github.com/naenumtou){.btn .btn-secondary}
+:::
 :::
 
-## Latest articles
+::: {.ds-section}
+::: {.section-head}
+## Recent blog posts {.section-title .unnumbered .unlisted}
+:::
 
 ::: {#recent}
+:::
+:::
+
+::: {.ds-section}
+::: {.section-head}
+## All blog posts {.section-title .unnumbered .unlisted}
+
+[View all](blog.qmd){.btn .btn-secondary .btn-sm}
+:::
+
+::: {#all-posts}
+:::
+:::
+
+::: {.newsletter}
+::: {}
+## Follow new posts {.unnumbered .unlisted}
+
+New articles on model logic and validation, roughly twice a month.
+:::
+
+::: {.btn-row}
+[RSS feed](blog.xml){.btn .btn-primary} [Follow on GitHub](https://github.com/naenumtou){.btn .btn-secondary}
+:::
 :::

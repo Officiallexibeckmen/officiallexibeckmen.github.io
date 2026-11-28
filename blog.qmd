@@ -1,16 +1,26 @@
 ---
-title: "Blog"
-description: "Articles on IFRS 9 / TFRS 9 credit risk modelling — model logic first, full code included."
+pagetitle: "Blog — naenumtou"
+page-layout: full
+toc: false
+body-classes: listing-page
 listing:
+  id: blog-posts
   contents: posts
   sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: true
-  filter-ui: true
-  fields: [date, title, description, categories, reading-time]
+  template: _templates/listing-grid.ejs
+  date-format: "D MMM YYYY"
+  fields: [title, description, date, author, categories, path, cover, tone]
   feed:
     items: 20
-page-layout: full
-title-block-banner: true
 ---
+
+::: {.hero}
+[The blog]{.eyebrow}
+
+# Notes on credit risk modelling
+
+[Key logic first, end-to-end code always included. Filter by topic below.]{.lead}
+:::
+
+::: {#blog-posts}
+:::

@@ -3,6 +3,8 @@ title: "Article title"
 description: "One or two sentences: the question this article answers."
 date: 2026-12-01
 categories: [PD]
+cover: lines        # histogram | survival | roc | decay | heatmap | calibration | code | lines
+tone: blue          # blue | pink | green | orange | brand
 draft: true          # remove this line to publish
 # image: thumbnail.png   # optional card image
 ---
@@ -41,8 +43,8 @@ $$
 
 ### 3. Third idea
 
-::: {.callout-tip}
-## What to remember
+::: {.callout-note}
+## Key idea
 The one or two sentences a reader should keep.
 :::
 
