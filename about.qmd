@@ -1,29 +1,36 @@
 ---
 title: "About"
 toc: false
-body-classes: page-plain
+page-layout: full
+body-classes: page-plain about-page
 image: assets/profile.jpg
-about:
-  template: trestles
-  image-shape: rounded
-  image-width: 14em   
-  links:
-    - icon: github
-      text: GitHub
-      href: https://github.com/naenumtou
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/sasiwut-chaiyadecha/
-    - icon: envelope
-      text: Email
-      href: naenumtou@gmail.com
 ---
 
+::: {.about-grid}
+
+::: {.about-left}
+
+[About]{.about-title}
+
+![](assets/profile.jpg){.about-photo fig-alt="Portrait of LengYi"}
+
+::: {.about-links}
+[<i class="bi bi-github"></i> GitHub](https://github.com/naenumtou){.btn .btn-secondary .btn-sm}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/sasiwut-chaiyadecha/){.btn .btn-secondary .btn-sm}
+[<i class="bi bi-envelope"></i> Email](mailto:naenumtou@gmail.com){.btn .btn-secondary .btn-sm}
+:::
+
+::: {.about-intro}
 I am a credit risk modeller and Former Consulting Manager in Financial Services Risk Management (FSRM) at EY Thailand (Ex-EY). I specialise in IFRS 9 / TFRS 9 Impairment modelling. For commercial/government banks and financial institutions across Thailand, I have developed and independently validated PD, LGD, EAD and SICR models, along with the ECL Frameworks they feed into.
 
 Credit scoring is also my core strength. I build scorecards with advanced machine learning to capture complex, non-linear risk patterns, and I keep them explainable and aligned with regulatory expectations.
 
 I combine rigorous statistics with strong programming to turn complex regulatory and business requirements into practical, audit-ready models.
+:::
+
+:::
+
+::: {.about-right}
 
 ## Expertise
 
@@ -37,4 +44,6 @@ I combine rigorous statistics with strong programming to turn complex regulatory
 
 Articles here explain the reasoning behind each model — the assumptions, the key logic and the pitfalls a validator would raise — with complete, reproducible code for every example. All data used is public or synthetic.
 
-*Replace the placeholder LinkedIn and email links above, and add a profile photo by setting `image:` in this page's header.*
+:::
+
+:::
