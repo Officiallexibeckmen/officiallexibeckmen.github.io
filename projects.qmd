@@ -1,33 +1,33 @@
 ---
-title: "โปรเจกต์"
-description: "ตัวอย่างโมเดล credit risk และ market risk แบบ open source"
+title: "Projects"
+description: "Selected open-source credit and market risk model implementations."
 toc: false
 body-classes: page-plain
 ---
 
-ทุกโปรเจกต์มี code ครบและรันซ้ำได้บน GitHub แก้หน้านี้เพื่อเลือก repo ที่ต้องการแสดง
+Each project is a full, reproducible implementation on GitHub. Edit this page to choose which repositories to feature.
 
 ::: {.project-grid}
 
 ::: {.project-card}
 ### Non-Maturity Deposit model
-ชุดโมเดลพฤติกรรมเงินฝากไม่มีกำหนดระยะเวลา สำหรับ IRRBB / ILAAP: deposit decay, การแยก core/non-core และสมมติฐาน repricing
+Behavioural NMD suite for IRRBB / ILAAP: deposit decay, core/non-core split and repricing assumptions.
 
-[ดูบน GitHub →](https://github.com/naenumtou/nmd_model)
+[View on GitHub →](https://github.com/naenumtou/nmd_model)
 :::
 
 ::: {.project-card}
-### ชื่อโปรเจกต์
-คำอธิบายสั้น ๆ หนึ่งบรรทัดว่าโมเดลนี้แก้ปัญหาอะไร
+### Project title
+One-line description of the model and the problem it solves.
 
-[ดูบน GitHub →](https://github.com/naenumtou)
+[View on GitHub →](https://github.com/naenumtou)
 :::
 
 ::: {.project-card}
-### ชื่อโปรเจกต์
-คำอธิบายสั้น ๆ หนึ่งบรรทัดว่าโมเดลนี้แก้ปัญหาอะไร
+### Project title
+One-line description of the model and the problem it solves.
 
-[ดูบน GitHub →](https://github.com/naenumtou)
+[View on GitHub →](https://github.com/naenumtou)
 :::
 
 :::

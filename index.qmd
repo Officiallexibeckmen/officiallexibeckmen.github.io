@@ -1,5 +1,5 @@
 ---
-pagetitle: "naenumtou — บันทึกเรื่อง credit risk modelling"
+pagetitle: "naenumtou — notes on credit risk modelling"
 page-layout: full
 toc: false
 body-classes: home-page
@@ -22,20 +22,20 @@ listing:
 ---
 
 ::: {.hero}
-[บันทึกเรื่อง credit risk modelling]{.eyebrow}
+[Notes on credit risk modelling]{.eyebrow}
 
-# เข้าใจโมเดล credit risk จาก logic ที่สำคัญจริง
+# Credit risk models, explained from the logic up
 
-[IFRS 9 / TFRS 9, PD, LGD, EAD และการ validate โมเดล — อธิบายเหตุผลเบื้องหลังแต่ละโมเดล จุดที่ validator มักถาม พร้อม code ครบ end-to-end ทุกบทความ]{.lead}
+[IFRS 9 / TFRS 9, PD, LGD, EAD and validation — the reasoning behind each model and the pitfalls a validator would raise, with full end-to-end code.]{.lead}
 
 ::: {.btn-row}
-[ติดตามผ่าน RSS](blog.xml){.btn .btn-primary} [GitHub](https://github.com/naenumtou){.btn .btn-secondary}
+[Subscribe via RSS](blog.xml){.btn .btn-primary} [GitHub](https://github.com/naenumtou){.btn .btn-secondary}
 :::
 :::
 
 ::: {.ds-section}
 ::: {.section-head}
-## บทความล่าสุด {.section-title .unnumbered .unlisted}
+## Recent blog posts {.section-title .unnumbered .unlisted}
 :::
 
 ::: {#recent}
@@ -44,9 +44,9 @@ listing:
 
 ::: {.ds-section}
 ::: {.section-head}
-## บทความทั้งหมด {.section-title .unnumbered .unlisted}
+## All blog posts {.section-title .unnumbered .unlisted}
 
-[ดูทั้งหมด](blog.qmd){.btn .btn-secondary .btn-sm}
+[View all](blog.qmd){.btn .btn-secondary .btn-sm}
 :::
 
 ::: {#all-posts}
@@ -55,12 +55,12 @@ listing:
 
 ::: {.newsletter}
 ::: {}
-## ติดตามบทความใหม่ {.unnumbered .unlisted}
+## Follow new posts {.unnumbered .unlisted}
 
-บทความใหม่เรื่อง logic ของโมเดลและการ validate ส่งตรงผ่าน RSS
+New articles on model logic and validation, roughly twice a month.
 :::
 
 ::: {.btn-row}
-[RSS feed](blog.xml){.btn .btn-primary} [ติดตามบน GitHub](https://github.com/naenumtou){.btn .btn-secondary}
+[RSS feed](blog.xml){.btn .btn-primary} [Follow on GitHub](https://github.com/naenumtou){.btn .btn-secondary}
 :::
 :::

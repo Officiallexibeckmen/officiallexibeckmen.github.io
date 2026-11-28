@@ -1,5 +1,6 @@
 # Applies to every post in this folder.
 freeze: auto
+lang: th              # articles are Thai by default; set lang: en for an English post
 author: "LengYi"
 date-format: "D MMM YYYY"
 body-classes: post-page

@@ -1,5 +1,5 @@
 ---
-pagetitle: "บทความ — naenumtou"
+pagetitle: "Blog — naenumtou"
 page-layout: full
 toc: false
 body-classes: listing-page
@@ -15,11 +15,11 @@ listing:
 ---
 
 ::: {.hero}
-[บทความ]{.eyebrow}
+[The blog]{.eyebrow}
 
-# บันทึกเรื่อง credit risk modelling
+# Notes on credit risk modelling
 
-[เน้น logic สำคัญและภาพรวมของโมเดล พร้อม code end-to-end ทุกบทความ เลือกดูตามหัวข้อได้ด้านล่าง]{.lead}
+[Key logic first, end-to-end code always included. Filter by topic below.]{.lead}
 :::
 
 ::: {#blog-posts}

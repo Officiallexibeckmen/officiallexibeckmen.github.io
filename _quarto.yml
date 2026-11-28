@@ -7,14 +7,14 @@ project:
     - "posts/*/index.ipynb"
     - "!posts/_template/"
 
-lang: th
+lang: en
 
 execute:
   freeze: auto
 
 website:
   title: "naenumtou"
-  description: "บันทึกเรื่อง credit risk modelling — IFRS 9 / TFRS 9, PD, LGD, EAD และการ validate โมเดล เน้น logic สำคัญ พร้อม code end-to-end"
+  description: "Notes on credit risk modelling — IFRS 9 / TFRS 9, PD, LGD, EAD and validation. Key logic first, end-to-end code included."
   site-url: https://naenumtou.github.io
   repo-url: https://github.com/naenumtou/naenumtou.github.io
   favicon: assets/favicon.svg
@@ -29,11 +29,11 @@ website:
     title: "naenumtou"
     left:
       - href: blog.qmd
-        text: บทความ
+        text: Blog
       - href: projects.qmd
-        text: โปรเจกต์
+        text: Projects
       - href: about.qmd
-        text: เกี่ยวกับ
+        text: About
     right:
       - icon: github
         href: https://github.com/naenumtou
@@ -42,7 +42,7 @@ website:
         href: blog.xml
         aria-label: RSS feed
   page-footer:
-    left: "© 2026 naenumtou · บันทึกเรื่อง credit risk modelling"
+    left: "© 2026 naenumtou · Notes on credit risk modelling"
     right:
       - icon: github
         href: https://github.com/naenumtou
@@ -64,7 +64,7 @@ format:
       - text: <script src="/assets/site.js"></script>
     toc: true
     toc-depth: 2
-    toc-title: "ในหน้านี้"
+    toc-title: "On this page"
     code-copy: true
     code-overflow: scroll
     highlight-style: github-dark

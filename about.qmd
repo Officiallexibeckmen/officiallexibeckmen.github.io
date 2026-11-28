@@ -1,5 +1,5 @@
 ---
-title: "เกี่ยวกับ"
+title: "About"
 toc: false
 body-classes: page-plain
 about:
@@ -16,21 +16,17 @@ about:
       href: mailto:you@example.com
 ---
 
-สวัสดีครับ ผม LengYi — quantitative credit risk modeller ในประเทศไทย ทำงานด้านการพัฒนาและ validate โมเดล IFRS 9 / TFRS 9 ทั้งพอร์ตสินเชื่อรายย่อย สินเชื่อไม่มีหลักประกัน และเงินฝาก
+Quantitative credit risk modeller based in Thailand, specialising in IFRS 9 / TFRS 9 model development and independent validation across retail, unsecured and deposit portfolios.
 
-## ความเชี่ยวชาญ
+## Expertise
 
-- โมเดล Probability of Default (PD), Loss Given Default (LGD) และ Exposure at Default (EAD)
-- กรอบการคำนวณ Expected Credit Loss (ECL), staging และ SICR
+- Probability of Default (PD), Loss Given Default (LGD) and Exposure at Default (EAD) modelling
+- Expected Credit Loss (ECL) frameworks, staging and SICR
 - Independent model validation
-- Behavioural model สำหรับ IRRBB / ILAAP
+- Behavioural models for IRRBB / ILAAP
 
-## เกี่ยวกับเว็บนี้
+## About this site
 
-บทความในเว็บนี้เน้นอธิบายเหตุผลเบื้องหลังแต่ละโมเดล — สมมติฐาน logic สำคัญ และจุดที่ validator มักถาม — พร้อม code ที่รันซ้ำได้ครบทุกตัวอย่าง ข้อมูลทั้งหมดเป็นข้อมูลสาธารณะหรือข้อมูลสังเคราะห์
+Articles here explain the reasoning behind each model — the assumptions, the key logic and the pitfalls a validator would raise — with complete, reproducible code for every example. All data used is public or synthetic.
 
-*แก้ลิงก์ LinkedIn และ email ด้านบนเป็นของจริง และใส่รูปโปรไฟล์ได้โดยเพิ่ม `image:` ในส่วนหัวของหน้านี้*
-
----
-
-*English: Quantitative credit risk modeller based in Thailand, specialising in IFRS 9 / TFRS 9 model development and independent validation.*
+*Replace the placeholder LinkedIn and email links above, and add a profile photo by setting `image:` in this page's header.*
