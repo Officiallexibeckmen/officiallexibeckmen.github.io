@@ -1,0 +1,28 @@
+---
+pagetitle: "naenumtou — credit risk modelling"
+page-layout: full
+title-block-banner: false
+toc: false
+listing:
+  id: recent
+  contents: posts
+  sort: "date desc"
+  type: grid
+  max-items: 6
+  categories: false
+  fields: [date, title, description, categories, reading-time]
+  feed: false
+---
+
+::: {.hero}
+# Credit risk models, explained from the logic up
+
+[Quantitative credit risk modeller working on IFRS 9 / TFRS 9 — PD, LGD, EAD and ECL frameworks, model development and independent validation. Articles focus on the reasoning behind each model; full end-to-end code is always included.]{.lead}
+
+[Read the blog](blog.qmd){.btn .btn-primary} [Projects](projects.qmd){.btn .btn-outline-primary}
+:::
+
+## Latest articles
+
+::: {#recent}
+:::

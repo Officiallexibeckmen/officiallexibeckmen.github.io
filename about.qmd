@@ -1,0 +1,31 @@
+---
+title: "About"
+toc: false
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/naenumtou
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com
+---
+
+Quantitative credit risk modeller based in Thailand, specialising in IFRS 9 / TFRS 9 model development and independent validation across retail, unsecured and deposit portfolios.
+
+## Expertise
+
+- Probability of Default (PD), Loss Given Default (LGD) and Exposure at Default (EAD) modelling
+- Expected Credit Loss (ECL) frameworks, staging and SICR
+- Independent model validation
+- Behavioural models for IRRBB / ILAAP
+
+## About this site
+
+Articles here explain the reasoning behind each model — the assumptions, the key logic and the pitfalls a validator would raise — with complete, reproducible code for every example. All data used is public or synthetic.
+
+*Replace the placeholder LinkedIn and email links above, and add a profile photo by setting `image:` in this page's header.*

@@ -1,0 +1,21 @@
+# Applies to every post in this folder.
+freeze: auto
+title-block-banner: true
+author: "naenumtou"
+code-fold: true
+code-summary: "Show code"
+code-tools: true
+citation: false
+# Comments: after enabling GitHub Discussions on the repo, get repo-id and
+# category-id from https://giscus.app and uncomment the block below.
+# comments:
+#   giscus:
+#     repo: naenumtou/naenumtou.github.io
+#     repo-id: "R_xxxxxxxx"
+#     category: "Announcements"
+#     category-id: "DIC_xxxxxxxx"
+#     mapping: pathname
+#     reactions-enabled: true
+#     theme:
+#       light: light
+#       dark: dark

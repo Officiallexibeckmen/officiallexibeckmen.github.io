@@ -1,0 +1,32 @@
+---
+title: "Projects"
+description: "Selected open-source credit and market risk model implementations."
+toc: false
+---
+
+Each project is a full, reproducible implementation on GitHub. Edit this page to choose which repositories to feature.
+
+::: {.project-grid}
+
+::: {.project-card}
+### Non-Maturity Deposit model
+Behavioural NMD suite for IRRBB / ILAAP: deposit decay, core/non-core split and repricing assumptions.
+
+[View on GitHub →](https://github.com/naenumtou/nmd_model)
+:::
+
+::: {.project-card}
+### Project title
+One-line description of the model and the problem it solves.
+
+[View on GitHub →](https://github.com/naenumtou)
+:::
+
+::: {.project-card}
+### Project title
+One-line description of the model and the problem it solves.
+
+[View on GitHub →](https://github.com/naenumtou)
+:::
+
+:::

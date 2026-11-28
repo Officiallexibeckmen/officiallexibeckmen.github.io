@@ -1,0 +1,79 @@
+---
+title: "Article title"
+description: "One or two sentences: the question this article answers."
+date: 2026-12-01
+categories: [PD]
+draft: true          # remove this line to publish
+# image: thumbnail.png   # optional card image
+---
+
+<!--
+HOW TO USE
+1. Copy this whole folder to posts/<yyyy-mm-short-name>/  (e.g. posts/2026-12-sicr-threshold/)
+2. Edit the header above, write the sections below.
+3. Remove `draft: true` when ready, then commit and push.
+-->
+
+## The problem
+
+What question does this model answer, and why does it matter under IFRS 9 / TFRS 9?
+
+## The model in one picture
+
+```{mermaid}
+flowchart LR
+  A[Input data] --> B[Step 1]
+  B --> C[Step 2]
+  C --> D[Output]
+```
+
+## Key logic
+
+### 1. First idea worth understanding
+
+Explain the reasoning. Use an equation only if it carries the idea:
+
+$$
+\text{PD}_i = \sigma(s_i)
+$$
+
+### 2. Second idea
+
+### 3. Third idea
+
+::: {.callout-tip}
+## What to remember
+The one or two sentences a reader should keep.
+:::
+
+## Pitfalls a validator will raise
+
+- Pitfall 1
+- Pitfall 2
+
+## Results
+
+```{python}
+#| label: setup
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(42)
+```
+
+```{python}
+#| label: fig-main
+#| fig-cap: "Describe the chart."
+fig, ax = plt.subplots(figsize=(7, 3.8))
+ax.plot(np.arange(10), rng.normal(size=10).cumsum())
+ax.spines[["top", "right"]].set_visible(False)
+plt.show()
+```
+
+## Takeaways
+
+- Point 1
+- Point 2
+
+*All data in this article is synthetic.*

@@ -1,0 +1,9 @@
+jupyter
+pyyaml
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+beautifulsoup4
+markdownify

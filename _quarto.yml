@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/*/index.qmd"
+    - "posts/*/index.ipynb"
+    - "!posts/_template/"
+
+execute:
+  freeze: auto
+
+website:
+  title: "naenumtou"
+  description: "Quantitative credit risk modelling: IFRS 9 / TFRS 9, PD, LGD, EAD and ECL, explained from the model logic up."
+  site-url: https://naenumtou.github.io
+  repo-url: https://github.com/naenumtou/naenumtou.github.io
+  favicon: assets/favicon.svg
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: blog.qmd
+        text: Blog
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/naenumtou
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS
+  page-footer:
+    left: "© 2026 naenumtou"
+    right: "Built with [Quarto](https://quarto.org) · Hosted on GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: [litera, assets/theme-light.scss]
+      dark: [darkly, assets/theme-dark.scss]
+    respect-user-color-scheme: true
+    css: assets/styles.css
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    highlight-style:
+      light: github
+      dark: github-dark
+    html-math-method: mathjax
+    smooth-scroll: true
+    link-external-newwindow: true

@@ -1,0 +1,13 @@
+// Shared design tokens for light and dark themes.
+// Change the accent colour or fonts here; both modes pick it up.
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+$font-family-sans-serif: "IBM Plex Sans Thai", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$font-family-base: $font-family-sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.7;
+$border-radius: 0.5rem;

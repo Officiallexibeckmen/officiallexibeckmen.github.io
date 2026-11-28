@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+@import "variables";
+
+$primary: #1f5f8b;          // accent: deep steel blue
+$body-color: #1d2733;
+$link-color: $primary;
+$navbar-bg: #ffffff;
+$navbar-fg: #1d2733;
+$footer-bg: #ffffff;
+$code-color: #8a3b12;
+$code-block-bg: #f6f8fa;
+
+/*-- scss:rules --*/
+body, p, li, .listing-description, .quarto-title-meta-contents { font-family: $font-family-sans-serif; }
+.navbar { border-bottom: 1px solid #e6e9ee; }
+.callout { border-radius: $border-radius; }
