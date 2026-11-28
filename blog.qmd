@@ -10,8 +10,7 @@ listing:
   template: _templates/listing-grid.ejs
   date-format: "D MMM YYYY"
   fields: [title, description, date, author, categories, path, cover, tone, lang]
-  feed:
-    items: 20
+  feed: false
 ---
 
 ::: {.hero}

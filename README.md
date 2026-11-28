@@ -44,7 +44,7 @@ Converted posts arrive as drafts; review each one, add categories, then remove `
 ```
 _quarto.yml          site settings, navbar, theme
 index.qmd            home
-blog.qmd             article listing (+ RSS at /blog.xml)
+blog.qmd             article listing with topic filters
 projects.qmd         featured repositories
 about.qmd            profile
 posts/_template/     starting point for new articles (never published)

@@ -29,7 +29,7 @@ listing:
 [IFRS 9 / TFRS 9, PD, LGD, EAD and validation — the reasoning behind each model and the pitfalls a validator would raise, with full end-to-end code.]{.lead}
 
 ::: {.btn-row}
-[Subscribe via RSS](blog.xml){.btn .btn-primary} [GitHub](https://github.com/naenumtou){.btn .btn-secondary}
+[Read the blog](blog.qmd){.btn .btn-primary} [GitHub](https://github.com/naenumtou){.btn .btn-secondary}
 :::
 :::
 
@@ -50,17 +50,5 @@ listing:
 :::
 
 ::: {#all-posts}
-:::
-:::
-
-::: {.newsletter}
-::: {}
-## Follow new posts {.unnumbered .unlisted}
-
-New articles on model logic and validation, roughly twice a month.
-:::
-
-::: {.btn-row}
-[RSS feed](blog.xml){.btn .btn-primary} [Follow on GitHub](https://github.com/naenumtou){.btn .btn-secondary}
 :::
 :::

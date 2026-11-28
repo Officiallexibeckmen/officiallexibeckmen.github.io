@@ -38,18 +38,12 @@ website:
       - icon: github
         href: https://github.com/naenumtou
         aria-label: GitHub
-      - icon: rss
-        href: blog.xml
-        aria-label: RSS feed
   page-footer:
     left: "© 2026 naenumtou · Notes on credit risk modelling"
     right:
       - icon: github
         href: https://github.com/naenumtou
         aria-label: GitHub
-      - icon: rss
-        href: blog.xml
-        aria-label: RSS feed
 
 format:
   html:
