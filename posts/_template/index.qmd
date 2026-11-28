@@ -6,6 +6,9 @@ categories: [PD]
 cover: lines        # histogram | survival | roc | decay | heatmap | calibration | code | lines
 tone: blue          # blue | pink | green | orange | brand
 draft: true          # remove this line to publish
+# lang: en           # uncomment for an English article (Thai is the default)
+# toc-title: "On this page"
+# code-summary: "Show code"
 # image: thumbnail.png   # optional card image
 ---
 

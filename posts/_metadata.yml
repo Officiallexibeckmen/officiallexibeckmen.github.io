@@ -4,17 +4,26 @@ author: "LengYi"
 date-format: "D MMM YYYY"
 body-classes: post-page
 toc-location: left
-toc-title: "On this page"
+toc-title: "ในบทความนี้"
 title-block-banner: false
 template-partials:
   - ../_templates/title-block.html
 code-fold: true
-code-summary: "Show code"
+code-summary: "ดู code"
 code-tools: false
 citation: false
 include-after-body:
   - text: |
-      <template id="author-card-template">
+      <template id="author-card-th">
+        <div class="author-card">
+          <div class="avatar" aria-hidden="true">LY</div>
+          <div>
+            <h4>LengYi</h4>
+            <p>Quantitative credit risk modeller ในประเทศไทย ทำงานด้านการพัฒนาและ validate โมเดล IFRS 9 / TFRS 9</p>
+          </div>
+        </div>
+      </template>
+      <template id="author-card-en">
         <div class="author-card">
           <div class="avatar" aria-hidden="true">LY</div>
           <div>
@@ -23,6 +32,10 @@ include-after-body:
           </div>
         </div>
       </template>
+# Language: posts are Thai by default. For an English post add:
+#   lang: en
+#   toc-title: "On this page"
+#   code-summary: "Show code"
 # Front-matter fields used by the design:
 #   cover: histogram | survival | roc | decay | heatmap | calibration | code | lines
 #   tone:  blue | pink | green | orange | brand   (cover colour; defaults from first category)

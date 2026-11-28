@@ -8,6 +8,7 @@ const tone = (c) => {
   if (/(pd|lgd|ead|ecl|model|calib|sicr|stag)/.test(k)) return 'blue';
   return 'brand';
 };
+const langBadge = (it) => it.lang === 'en' ? '<span class="badge badge-lang">EN</span>' : '';
 const arrow = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
 const gridId = 'grid-' + Math.random().toString(36).slice(2, 8);
 const allCats = [];
@@ -15,21 +16,22 @@ items.forEach((it) => (it.categories || []).forEach((c) => { if (!allCats.includ
 %>
 <% if (allCats.length > 1) { %>
 <div class="tabs" role="tablist" data-filter-tabs="<%= gridId %>">
-  <button class="tab" role="tab" aria-selected="true" data-tag="all">View all</button>
+  <button class="tab" role="tab" aria-selected="true" data-tag="all">ทั้งหมด</button>
   <% allCats.forEach((c) => { %><button class="tab" role="tab" aria-selected="false" data-tag="<%= c %>"><%= c %></button><% }) %>
+  <% if (items.some((it) => it.lang === 'en')) { %><button class="tab" role="tab" aria-selected="false" data-tag="lang:en">English</button><% } %>
 </div>
 <% } %>
 <div class="grid-3" id="<%= gridId %>">
 <% for (const item of items) {
   const cats = (item.categories || []).slice(0, 3);
   const topic = item.tone || tone(cats[0] || ''); %>
-<article class="post-card" data-tags="<%= (item.categories || []).join('|') %>" <%= metadataAttrs(item) %>>
+<article class="post-card" data-tags="<%= (item.categories || []).concat(item.lang === 'en' ? ['lang:en'] : []).join('|') %>" <%= metadataAttrs(item) %>>
   <a href="<%= item.path %>" class="cover" tabindex="-1" aria-hidden="true" data-cover="<%= item.cover || 'lines' %>" data-tone="<%= topic %>"></a>
   <div class="post-body">
     <p class="meta-eyebrow"><%= item.author ? [].concat(item.author)[0] + ' • ' : '' %><%= item.date || '' %></p>
     <h3 class="post-title"><a href="<%= item.path %>"><span><%= item.title %></span></a><%= arrow %></h3>
     <p class="excerpt"><%= item.description || '' %></p>
-    <div class="badges"><% cats.forEach((c, i) => { %><span class="badge badge-<%= i === 0 ? 'brand' : tone(c) %>"><%= c %></span><% }) %></div>
+    <div class="badges"><%= langBadge(item) %><% cats.forEach((c, i) => { %><span class="badge badge-<%= i === 0 ? 'brand' : tone(c) %>"><%= c %></span><% }) %></div>
   </div>
 </article>
 <% } %>

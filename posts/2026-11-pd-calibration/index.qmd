@@ -4,6 +4,9 @@ description: "A scorecard ranks borrowers; calibration decides the level. How to
 date: 2026-11-28
 categories: [PD, Calibration, IFRS 9]
 cover: histogram
+lang: en
+toc-title: "On this page"
+code-summary: "Show code"
 tone: blue
 image: thumbnail.png
 ---

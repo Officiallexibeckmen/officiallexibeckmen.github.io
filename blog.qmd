@@ -1,5 +1,5 @@
 ---
-pagetitle: "Blog — naenumtou"
+pagetitle: "บทความ — naenumtou"
 page-layout: full
 toc: false
 body-classes: listing-page
@@ -9,17 +9,17 @@ listing:
   sort: "date desc"
   template: _templates/listing-grid.ejs
   date-format: "D MMM YYYY"
-  fields: [title, description, date, author, categories, path, cover, tone]
+  fields: [title, description, date, author, categories, path, cover, tone, lang]
   feed:
     items: 20
 ---
 
 ::: {.hero}
-[The blog]{.eyebrow}
+[บทความ]{.eyebrow}
 
-# Notes on credit risk modelling
+# บันทึกเรื่อง credit risk modelling
 
-[Key logic first, end-to-end code always included. Filter by topic below.]{.lead}
+[เน้น logic สำคัญและภาพรวมของโมเดล พร้อม code end-to-end ทุกบทความ เลือกดูตามหัวข้อได้ด้านล่าง]{.lead}
 :::
 
 ::: {#blog-posts}
