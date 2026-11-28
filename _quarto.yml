@@ -6,6 +6,8 @@ project:
     - "posts/*/index.qmd"
     - "posts/*/index.ipynb"
     - "!posts/_template/"
+  post-render:
+    - scripts/cache_bust.py
 
 lang: en
 
