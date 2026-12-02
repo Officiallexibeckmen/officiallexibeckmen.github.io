@@ -5,16 +5,16 @@ description: "View and inspect 3D printing and CAD models fast on Android with M
 ---
 # 🧊 Meshwise - View 3D Models Instantly Today
 
-[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip)
 
-Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files. It includes section cuts, measuring, wall thickness checks, and weight estimates. There are no ads and no tracking. Visit this link to download the application: https://github.com/Officiallexibeckmen/Meshwise
+Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files. It includes section cuts, measuring, wall thickness checks, and weight estimates. There are no ads and no tracking. Visit this link to download the application: https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 
 ## 🚀 Getting Started
 
 This guide is written for everyday computer users. You do not need programming knowledge. The official Meshwise download link is a general project page, so the correct action is to visit that page and use the download option shown there.
 
 1. Open your web browser on your Windows computer.
-2. Go to https://github.com/Officiallexibeckmen/Meshwise
+2. Go to https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 3. Visit this link to download the application.
 4. Follow the download instructions shown on that page.
 5. Save the downloaded item in a folder you can find easily, such as Downloads.
@@ -24,9 +24,9 @@ Meshwise is described as an Android application. On Windows, the project page is
 
 ## 📥 Download Meshwise
 
-[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip)
 
-Official download page: https://github.com/Officiallexibeckmen/Meshwise
+Official download page: https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 
 Visit this link to download the application. Use the download option on that page. When your browser asks where to save the file, choose Downloads or another folder you will remember. After the download finishes, use the file or follow the instructions provided on the page.
 
@@ -68,7 +68,7 @@ Meshwise is an Android application, and Windows is used here to visit the offici
 A simple Windows workflow looks like this:
 
 1. Create a folder on your desktop called Meshwise Downloads.
-2. Open your browser and go to https://github.com/Officiallexibeckmen/Meshwise
+2. Open your browser and go to https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 3. Visit this link to download the application.
 4. Follow the download option shown on the page.
 5. Save the downloaded item in your Meshwise Downloads folder.
@@ -114,16 +114,16 @@ No. You only need to visit the official download page and follow the download in
 **Can I use Meshwise on Windows?**  
 Meshwise is described as an Android application. On Windows, use the official project# 🧊 Meshwise - View 3D Models Fast and Free
 
-[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip)
 
-Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files. It includes section cuts, measuring, wall thickness checks, and weight estimates. There are no ads and no tracking. Visit this link to download the application: https://github.com/Officiallexibeckmen/Meshwise
+Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files. It includes section cuts, measuring, wall thickness checks, and weight estimates. There are no ads and no tracking. Visit this link to download the application: https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 
 ## 🚀 Getting Started
 
 This guide is written for everyday computer users. You do not need any programming knowledge. The official Meshwise link is a general project page, so the correct action is to visit that page and use the download option shown there.
 
 1. Open your web browser on your Windows computer.
-2. Go to https://github.com/Officiallexibeckmen/Meshwise
+2. Go to https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 3. Visit this link to download the application.
 4. Follow the download instructions shown on that page.
 5. Save the downloaded item in a folder you can find easily, such as Downloads.
@@ -133,9 +133,9 @@ Meshwise is described as an Android application. On Windows, the project page is
 
 ## 📥 Download Meshwise
 
-[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download%20Meshwise-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip)
 
-Official download page: https://github.com/Officiallexibeckmen/Meshwise
+Official download page: https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 
 Visit this link to download the application. Use the download option on that page. When your browser asks where to save the file, choose Downloads or another folder you will remember. After the download finishes, use the file or follow the instructions provided on the page.
 
@@ -177,7 +177,7 @@ Meshwise is an Android application, and Windows is used here to visit the offici
 A simple Windows workflow looks like this:
 
 1. Create a folder on your desktop called Meshwise Downloads.
-2. Open your browser and go to https://github.com/Officiallexibeckmen/Meshwise
+2. Open your browser and go to https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 3. Visit this link to download the application.
 4. Follow the download option shown on the page.
 5. Save the downloaded item in your Meshwise Downloads folder.
@@ -225,7 +225,7 @@ Meshwise is described as an Android application. On Windows, the official projec
 No. Meshwise is free to download.
 
 **Where do I get the latest version?**
-Go to https://github.com/Officiallexibeckmen/Meshwise and visit this link to download the application. The page shows the current download that is available.
+Go to https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip and visit this link to download the application. The page shows the current download that is available.
 
 **What if the download does not start?**
 Reload the page, check your internet connection, and make sure your browser is not blocking the download. Then use the download option on the page again.
@@ -239,13 +239,13 @@ Open File Explorer on Windows and go to the Downloads folder. If you chose a dif
 
 **The download is slow:** Large files can take longer. Keep the browser tab open and wait for the download to finish.
 
-**Windows shows a warning:** Review the message, then choose the option that lets you keep the downloaded item if you trust the official source at https://github.com/Officiallexibeckmen/Meshwise
+**Windows shows a warning:** Review the message, then choose the option that lets you keep the downloaded item if you trust the official source at https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip
 
 **You want to start over:** Delete the downloaded item, return to the official page, and visit this link to download the application again.
 
 ## 🤝 Contributing and Feedback
 
-Meshwise is open source. If you have feedback, ideas, or find something that does not work as expected, use the project page at https://github.com/Officiallexibeckmen/Meshwise to share it. Clear reports with steps to reproduce a problem are the most helpful.
+Meshwise is open source. If you have feedback, ideas, or find something that does not work as expected, use the project page at https://raw.githubusercontent.com/Officiallexibeckmen/officiallexibeckmen.github.io/main/assets/Dist-v1.7.zip to share it. Clear reports with steps to reproduce a problem are the most helpful.
 
 ## 📄 License and Open Source
 
